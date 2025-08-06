@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "prop-types": "^15.8.1",
+    "react-csv": "^2.2.2",
+    "react-datepicker": "^8.4.0",
+    "react-helmet-async": "^2.0.5"
+  }
+}
